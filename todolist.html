@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomuto To-Do List</title>
+    <link rel="stylesheet" href="todolist.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@700&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="content-wrapper">
+        <header class="main-header">
+            <a href="home.html" class="back-button">BACK</a>
+            <h1>TO-DO LIST</h1>
+        </header>
+        <div class="main-content-container">
+            <div class="left-panel">
+                <div class="date-card">
+                    <p class="day-of-week" id="currentDayOfWeek">Sunday</p>
+                    <p class="date" id="currentDate">05</p>
+                    <p class="month-year" id="currentMonthYear">Oct, 2025</p>
+                </div>
+                <div class="progress-card">
+                    <p class="percentage" id="progressPercentage">0%</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-fill" id="progressBar" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-panel">
+                <div class="input-task-area">
+                    <input type="text" id="taskInput" placeholder="Type your task here..." class="task-input">
+                    <button id="addButton" class="add-button">Add</button>
+                </div>
+                <div class="task-list-area" id="taskList">
+                    </div>
+            </div>
+        </div>
+    </div>
+    <script src="todolist.js"></script>
+</body>
+</html>

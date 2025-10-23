@@ -1,0 +1,121 @@
+:root {
+    --cream-light: #FFFBF0; 
+    --red-dark: #A31A21;   
+    --red-text: #8E0E14;    
+}
+
+
+body {
+    margin: 0;
+    font-family: 'Balsamiq Sans', cursive; 
+    background-color: var(--cream-light); 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh;
+}
+
+
+.login-page {
+    display: flex; 
+    width: 800px; 
+    height: 500px; 
+    background-color: var(--cream-light);
+    border-radius: 15px; 
+    overflow: hidden; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+}
+
+
+.left-panel {
+    flex: 2; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 40px;
+    color: var(--red-text); 
+    text-align: center; 
+}
+
+
+.right-panel {
+    flex: 1; 
+    background-color: var(--red-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tomuto-logo-large {
+    width: 150px; 
+    height: auto;
+}
+
+
+.login-title {
+    font-family: 'Press Start 2P', cursive; 
+    font-size: 2.5em; 
+    margin-bottom: 40px;
+    color: var(--red-text);
+}
+
+.login-form {
+    width: 100%;
+    max-width: 300px; 
+    margin-top: 10px; 
+}
+
+.form-group {
+    margin-bottom: 30px; 
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px; 
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--red-text); 
+}
+
+.form-group input {
+    width: 100%;
+    box-sizing: border-box; 
+    
+    padding: 12px 15px;
+    border: 2px solid var(--red-text); 
+    border-radius: 30px; 
+    background-color: var(--cream-light); 
+    font-size: 1.1em;
+    color: var(--red-text);
+    outline: none; 
+}
+
+.form-group input:focus {
+    border-color: var(--red-dark);
+}
+
+.login-button {
+    background-color: var(--red-dark);
+    color: var(--cream-light);
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    font-family: inherit;
+    font-weight: bold;
+    border-radius: 30px; 
+    cursor: pointer;
+    margin-top: 15px; 
+    box-shadow: 0 4px 0 0 #8E0E14;
+    transition: all 0.1s ease;
+}
+
+.login-button:hover {
+    background-color: #C0222B;
+}
+
+.login-button:active {
+    box-shadow: 0 1px 0 0 #8E0E14;
+    transform: translateY(3px);
+}

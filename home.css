@@ -1,0 +1,112 @@
+:root {
+    --cream-light: #FFFBF0; 
+    --red-dark: #A31A21;    
+    --text-color: #FFECB8;  
+    --shadow-color: #8E0E14; 
+    --card-margin: 25px;            
+    --max-content-width: 1250px;     
+}
+
+
+body {
+    margin: 0;
+    font-family: 'Balsamiq Sans', cursive; 
+    background-color: var(--cream-light); 
+    
+}
+
+.content-wrapper {
+    min-height: 100vh;
+    background-color: var(--cream-light);
+}
+
+
+.main-header {
+    background-color: var(--red-dark);
+    color: var(--text-color);
+    padding: 35px 0; 
+    border-radius: 0; 
+    text-align: center;
+    margin-bottom: 0; 
+    font-size: 30px;
+}
+
+.main-header h1 {
+    max-width: var(--max-content-width); 
+    margin: 0 auto; 
+    padding: 0 var(--card-margin); 
+    font-size: 2em; 
+    letter-spacing: 2px;
+}
+
+
+.options-container {
+    padding: var(--card-margin); 
+    max-width: var(--max-content-width); 
+    margin: 0 auto; 
+    background-color: var(--cream-light); 
+    padding-top: 50px; 
+}
+
+
+.option-card {
+    display: block; 
+    background-color: var(--red-dark);
+    color: var(--text-color);
+    text-decoration: none; 
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: var(--card-margin); 
+    box-shadow: 0 5px 0 0 var(--shadow-color); 
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.option-card h2 {
+    font-size: 3em;
+    margin: 0;
+    padding-bottom: 5px; 
+    letter-spacing: 1px;
+}
+
+
+.card-content {
+    min-height: 180px; 
+}
+
+.option-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 0 var(--shadow-color);
+}
+
+.option-card:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 0 var(--shadow-color);
+}
+
+.bottom-options {
+    display: flex;
+    gap: var(--card-margin); 
+    margin-bottom: 50px; 
+}
+
+.half-width-card {
+    flex: 1; 
+    margin-bottom: 0; 
+}
+
+.half-width-card .card-content {
+    min-height: 120px; 
+}
+
+@media (max-width: 600px) {
+    .main-header h1 {
+        font-size: 1.5em;
+    }
+    .options-container {
+        padding: 15px;
+    }
+    .bottom-options {
+        flex-direction: column; 
+        gap: 15px;
+    }
+}

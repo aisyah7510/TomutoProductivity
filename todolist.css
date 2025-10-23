@@ -1,0 +1,234 @@
+:root {
+    --cream-light: #FFFBF0; 
+    --red-dark: #A31A21;    
+    --text-color-light: #FFECB8;  
+    --text-color-dark: #8E0E14;   
+    --shadow-color: #791014;      
+    --font-pixel: 'Press Start 2P', cursive;
+    --font-rounded: 'Balsamiq Sans', cursive;
+    --max-content-width: 1000px;
+    --border-radius-main: 15px;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-rounded); 
+    background-color: #EFEFEF; 
+}
+
+.content-wrapper {
+    min-height: 100vh;
+    background-color: var(--cream-light); 
+}
+
+.main-header {
+    position: relative;
+    background-color: var(--red-dark);
+    color: var(--text-color-light);
+    padding: 20px 0; 
+    text-align: center;
+    box-shadow: 0 4px 0 0 var(--shadow-color); 
+}
+
+.back-button {
+    position: absolute;
+    top: 50%;
+    left: 25px;
+    transform: translateY(-50%);
+    color: var(--text-color-light);
+    text-decoration: none;
+    font-size: 1.1em;
+    font-family: var(--font-rounded);
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.back-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.main-header h1 {
+    font-family: var(--font-pixel); 
+    max-width: var(--max-content-width); 
+    margin: 0 auto; 
+    padding: 0 25px; 
+    font-size: 2em; 
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 10;
+}
+
+.main-content-container {
+    display: flex;
+    max-width: var(--max-content-width); 
+    margin: 30px auto; 
+    padding: 0 25px;
+    gap: 30px;
+}
+
+.left-panel {
+    flex: 1; 
+    min-width: 250px; 
+}
+
+.date-card, .progress-card {
+    background-color: var(--red-dark);
+    color: var(--text-color-light);
+    border-radius: var(--border-radius-main);
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 0 0 var(--shadow-color);
+}
+
+.date-card .day-of-week {
+    font-size: 1.2em;
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+.date-card .date {
+    font-family: var(--font-pixel);
+    font-size: 4em;
+    margin: 0;
+    line-height: 1em;
+}
+
+.date-card .month-year {
+    font-size: 1.2em;
+    margin-top: 5px;
+}
+
+.progress-card .percentage {
+    font-size: 1.2em;
+    margin: 0 0 10px 0;
+    font-weight: bold;
+}
+
+.progress-bar-container {
+    background-color: var(--text-color-light);
+    border-radius: 10px;
+    height: 20px;
+    width: 80%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background-color: var(--red-dark);
+    height: 100%;
+    transition: width 0.3s ease-in-out; 
+}
+
+
+.right-panel {
+    flex: 3; 
+}
+
+.input-task-area {
+    display: flex;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.task-input {
+    flex-grow: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: var(--border-radius-main);
+    background-color: var(--cream-light); 
+    box-shadow: 0 0 0 3px var(--red-dark) inset; 
+    font-size: 1.1em;
+    color: var(--red-dark);
+    font-family: inherit;
+    outline: none;
+}
+
+.add-button {
+    background-color: var(--red-dark);
+    color: var(--text-color-light);
+    border: none;
+    border-radius: var(--border-radius-main);
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 0 0 var(--shadow-color);
+    transition: all 0.1s ease;
+}
+.add-button:active {
+    box-shadow: 0 1px 0 0 var(--shadow-color);
+    transform: translateY(2px);
+}
+
+.task-list-area {
+    background-color: var(--cream-light);
+    border-radius: var(--border-radius-main);
+    padding: 20px;
+    box-shadow: 0 0 0 3px var(--red-dark); 
+    min-height: 190px; 
+    color: var(--text-color-dark);
+    font-size: 1.2em;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.task-item input[type="checkbox"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--text-color-dark);
+    border-radius: 4px;
+    margin-right: 15px;
+    cursor: pointer;
+    position: relative;
+    top: 2px;
+}
+
+.task-item input[type="checkbox"]:checked {
+    background-color: var(--red-dark);
+    border-color: var(--red-dark);
+}
+
+.task-item input[type="checkbox"]:checked::after {
+    content: '\2713'; 
+    color: var(--text-color-light);
+    font-size: 1em;
+    position: absolute;
+    top: -2px;
+    left: 2px;
+}
+
+.task-item label {
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .main-content-container {
+        flex-direction: column;
+        margin: 20px;
+        padding: 0;
+    }
+    .left-panel {
+        min-width: unset;
+        display: flex;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+    .date-card, .progress-card {
+        flex: 1;
+    }
+
+    .back-button {
+        left: 15px;
+        font-size: 1em;
+    }
+}
